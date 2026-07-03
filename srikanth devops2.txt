@@ -1,0 +1,155 @@
+git init 
+git clone 
+ cd name url /
+ls
+touch sri sri1
+ls 
+git add .
+git status 
+ git commit -m"add some files"
+git push origin main
+go to git hub restart the website added some files 
+right some data in the file 
+commit 
+cat sri sri1
+pull origin main 
+ cat sri sri1
+git switch main
+
+sri vim 
+write some data 
+git add.ss
+git push origin main 
+git commit -m "add some data in the repositry "
+git push origin main 
+
+
+
+sudo apt update
+ssh-keygen 
+enter
+enter pwd
+enter pwd
+public id...........
+cat public ...
+public key-gen copy git setting add ssh-key
+
+
+
+
+
+jenkins 
+sudo -i
+sudo apt update 
+sudo apt install openjdk-21-jrd -y
+jenkins --version
+wet/add jenkins install 
+wet /add jenkins install 
+sudo apt update 
+sudo  jenkins install 
+ port 8080
+create pot 8080 in security group 
+go to web site and take  publice ip adress go to web site public ip adress with  8080
+  jenkins open 
+ copy vir/jr/we/
+cat paste 
+copy password 
+paste jenkins 
+add admin 
+addmin 
+password defalt 
+save jenkins 
+
+
+
+Jenkins ci cd add openjdk-21- y install 
+
+get to GitHub repository form git hub url 
+ add in Jenkins url  write scrit ci cd 
+pipeline 
+..........
+.........
+.........
+
+
+
+
+
+
+
+
+
+
+tomcat
+
+ sudo su  -                           	
+# apt-get update
+# apt-get install openjdk-21-jre -y    
+# java -version
+apt-get install maven -y       	<---- to install maven
+# mvn --version
+# git clone https://github.com/devopstraining611-282/mavenproject.git
+
+ cd mavenproject
+mvn clean 
+# mvn compile
+# mvn test
+# mvn package 
+# mvn install
+wget google tomcat copy 11 link 
+tar -xvzf apache-tomcat-11.0.22.tar.gz
+mv apache-tomcat-11.0.22 tom cat 11 
+cd tomcat11
+cd bin 
+sh startup.sh
+pubip 8080
+
+cd tomcat11
+cd webapps 
+cd manager 
+cd META-INF 
+vi context.xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Context antiResourceLocking="false" privileged="true" >
+  <!-- Allow access from anywhere (for testing only!) -->
+  <Valve className="org.apache.catalina.valves.RemoteAddrValve" allow=".*" />
+</Context>
+
+cd tomcat11
+cd confg
+vi tomcat-users.xml
+
+<tomcat-users>
+    <role rolename="manager-gui"/>
+    <role rolename="admin-gui"/>
+    <user username="admin" password="admin123" roles="manager-gui,admin-gui"/>
+</tomcat-users>
+
+cd tomcat11
+cd bin 
+sh  shutdown.sh
+sh startup.sh
+tomcat refresh
+username :admin
+pwd admin123
+cd tomcat11 
+cd webapps
+wget https://tomcat.apache.org/tomcat-7.0-doc/appdev/sample/sample.war
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
